@@ -10,10 +10,6 @@
   "source": "BLS via FRED",
   "raw_observations": [
     {
-      "date": "2021-10-01",
-      "value": 11238.0
-    },
-    {
       "date": "2021-11-01",
       "value": 11199.0
     },
@@ -247,16 +243,16 @@
     },
     {
       "date": "2026-09-01",
-      "value": 7523.0
+      "value": 7525.0
+    },
+    {
+      "date": "2026-10-01",
+      "value": 7739.0
     }
   ],
-  "latest_raw_date": "2026-09-01",
-  "latest_raw_value": 7523.0,
+  "latest_raw_date": "2026-10-01",
+  "latest_raw_value": 7739.0,
   "yoy_observations": [
-    {
-      "date": "2022-10-01",
-      "value": -7.039
-    },
     {
       "date": "2022-11-01",
       "value": -5.063
@@ -443,16 +439,16 @@
     },
     {
       "date": "2026-09-01",
-      "value": 4.938
+      "value": 4.966
+    },
+    {
+      "date": "2026-10-01",
+      "value": 7.936
     }
   ],
-  "latest_yoy_date": "2026-09-01",
-  "latest_yoy_value": 4.938,
+  "latest_yoy_date": "2026-10-01",
+  "latest_yoy_value": 7.936,
   "mom_observations": [
-    {
-      "date": "2021-11-01",
-      "value": -0.347
-    },
     {
       "date": "2021-12-01",
       "value": 2.866
@@ -683,16 +679,16 @@
     },
     {
       "date": "2026-09-01",
-      "value": 4.631
+      "value": 4.659
+    },
+    {
+      "date": "2026-10-01",
+      "value": 2.844
     }
   ],
-  "latest_mom_date": "2026-09-01",
-  "latest_mom_value": 4.631,
+  "latest_mom_date": "2026-10-01",
+  "latest_mom_value": 2.844,
   "observations": [
-    {
-      "date": "2021-10-01",
-      "value": 11238.0
-    },
     {
       "date": "2021-11-01",
       "value": 11199.0
@@ -927,11 +923,15 @@
     },
     {
       "date": "2026-09-01",
-      "value": 7523.0
+      "value": 7525.0
+    },
+    {
+      "date": "2026-10-01",
+      "value": 7739.0
     }
   ],
-  "latest_date": "2026-09-01",
-  "latest_value": 7523.0,
-  "fetched_at": "2026-11-03T20:00:14.212644Z",
+  "latest_date": "2026-10-01",
+  "latest_value": 7739.0,
+  "fetched_at": "2026-12-02T11:39:54.967000Z",
   "count": 60
 }

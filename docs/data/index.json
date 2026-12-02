@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:27:44.713878Z",
+  "generated_at": "2026-12-02T11:40:12.306760Z",
   "indicators": [
     {
       "id": "CPIAUCSL",
@@ -233,13 +233,13 @@
       "category": "labor",
       "unit": "K",
       "frequency": "monthly",
-      "latest_date": "2026-09-01",
-      "latest_value": 7523.0,
-      "prev_value": 7190.0,
-      "change": 333.0,
+      "latest_date": "2026-10-01",
+      "latest_value": 7739.0,
+      "prev_value": 7525.0,
+      "change": 214.0,
       "signal": "⚪",
       "source": "BLS via FRED",
-      "updated_at": "2026-11-03T20:00:14.212644Z"
+      "updated_at": "2026-12-02T11:39:54.967000Z"
     },
     {
       "id": "UMCSENT",
@@ -263,13 +263,13 @@
       "category": "sentiment",
       "unit": "Index",
       "frequency": "daily",
-      "latest_date": "2026-11-27",
-      "latest_value": 23.81,
-      "prev_value": 26.8,
-      "change": -2.99,
+      "latest_date": "2026-11-30",
+      "latest_value": 21.96,
+      "prev_value": 23.81,
+      "change": -1.85,
       "signal": "⚪",
       "source": "CBOE via FRED",
-      "updated_at": "2026-12-01T03:27:30.954174Z"
+      "updated_at": "2026-12-02T11:39:56.715669Z"
     },
     {
       "id": "NFCI",
@@ -308,13 +308,13 @@
       "category": "credit",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-11-27",
-      "latest_value": 0.97,
-      "prev_value": 0.99,
-      "change": -0.02,
+      "latest_date": "2026-11-30",
+      "latest_value": 0.96,
+      "prev_value": 0.97,
+      "change": -0.01,
       "signal": "⚪",
       "source": "ICE via FRED",
-      "updated_at": "2026-12-01T03:27:33.786035Z"
+      "updated_at": "2026-12-02T11:39:59.565626Z"
     },
     {
       "id": "FEDFUNDS",
@@ -323,13 +323,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "monthly",
-      "latest_date": "2026-10-01",
+      "latest_date": "2026-11-01",
       "latest_value": 3.88,
-      "prev_value": 3.75,
-      "change": 0.13,
+      "prev_value": 3.88,
+      "change": 0.0,
       "signal": "⚪",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-11-04T02:01:43.912426Z"
+      "updated_at": "2026-12-02T11:40:01.134706Z"
     },
     {
       "id": "DGS2",
@@ -338,13 +338,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-11-27",
-      "latest_value": 4.69,
-      "prev_value": 4.61,
-      "change": 0.08,
+      "latest_date": "2026-11-30",
+      "latest_value": 4.74,
+      "prev_value": 4.69,
+      "change": 0.05,
       "signal": "⚪",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-01T03:27:35.628279Z"
+      "updated_at": "2026-12-02T11:40:02.026863Z"
     },
     {
       "id": "DGS10",
@@ -353,13 +353,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-11-27",
-      "latest_value": 4.94,
-      "prev_value": 4.85,
-      "change": 0.09,
+      "latest_date": "2026-11-30",
+      "latest_value": 4.93,
+      "prev_value": 4.94,
+      "change": -0.01,
       "signal": "⚪",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-01T03:27:36.664525Z"
+      "updated_at": "2026-12-02T11:40:02.966501Z"
     },
     {
       "id": "DGS30",
@@ -368,13 +368,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-11-27",
-      "latest_value": 5.33,
-      "prev_value": 5.24,
-      "change": 0.09,
+      "latest_date": "2026-11-30",
+      "latest_value": 5.31,
+      "prev_value": 5.33,
+      "change": -0.02,
       "signal": "⚪",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-01T03:27:37.804055Z"
+      "updated_at": "2026-12-02T11:40:04.348157Z"
     },
     {
       "id": "T10Y2Y",
@@ -413,13 +413,13 @@
       "category": "credit",
       "unit": "%",
       "frequency": "quarterly",
-      "latest_date": "2026-04-01",
-      "latest_value": 2.85,
-      "prev_value": 2.91,
-      "change": -0.06,
+      "latest_date": "2026-07-01",
+      "latest_value": 2.83,
+      "prev_value": 2.85,
+      "change": -0.02,
       "signal": "🟡",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-10-20T01:09:22.079211Z"
+      "updated_at": "2026-12-02T11:40:07.965123Z"
     },
     {
       "id": "DRSFRMACBS",
@@ -428,13 +428,13 @@
       "category": "credit",
       "unit": "%",
       "frequency": "quarterly",
-      "latest_date": "2026-04-01",
-      "latest_value": 1.86,
-      "prev_value": 1.88,
-      "change": -0.02,
+      "latest_date": "2026-07-01",
+      "latest_value": 1.81,
+      "prev_value": 1.85,
+      "change": -0.04,
       "signal": "🟢",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-10-20T01:09:22.918223Z"
+      "updated_at": "2026-12-02T11:40:08.863234Z"
     },
     {
       "id": "BAMLH0A0HYM2",
@@ -443,13 +443,13 @@
       "category": "credit",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-11-27",
-      "latest_value": 3.68,
-      "prev_value": 3.77,
-      "change": -0.09,
+      "latest_date": "2026-11-30",
+      "latest_value": 3.6,
+      "prev_value": 3.68,
+      "change": -0.08,
       "signal": "⚪",
       "source": "ICE via FRED",
-      "updated_at": "2026-12-01T03:27:42.100573Z"
+      "updated_at": "2026-12-02T11:40:09.752906Z"
     },
     {
       "id": "HOUST",

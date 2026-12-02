@@ -1,9 +1,20 @@
 {
-  "run_at": "2026-12-01T11:06:43.649722Z",
+  "run_at": "2026-12-02T11:40:13.746295Z",
   "mode": "daily,monthly_early",
   "targets": 33,
-  "updated": 0,
-  "updated_ids": [],
+  "updated": 10,
+  "updated_ids": [
+    "JTSJOL",
+    "VIXCLS",
+    "BAMLC0A0CM",
+    "FEDFUNDS",
+    "DGS2",
+    "DGS10",
+    "DGS30",
+    "DRCCLACBS",
+    "DRSFRMACBS",
+    "BAMLH0A0HYM2"
+  ],
   "alerts": 3,
   "errors": 0
 }

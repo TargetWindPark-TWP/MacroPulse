@@ -10,10 +10,6 @@
   "source": "Federal Reserve via FRED",
   "raw_observations": [
     {
-      "date": "2021-07-01",
-      "value": 1.53
-    },
-    {
       "date": "2021-10-01",
       "value": 1.57
     },
@@ -43,7 +39,7 @@
     },
     {
       "date": "2023-07-01",
-      "value": 2.95
+      "value": 2.94
     },
     {
       "date": "2023-10-01",
@@ -55,7 +51,7 @@
     },
     {
       "date": "2024-04-01",
-      "value": 3.22
+      "value": 3.23
     },
     {
       "date": "2024-07-01",
@@ -75,11 +71,11 @@
     },
     {
       "date": "2025-07-01",
-      "value": 2.99
+      "value": 2.98
     },
     {
       "date": "2025-10-01",
-      "value": 2.95
+      "value": 2.94
     },
     {
       "date": "2026-01-01",
@@ -88,15 +84,15 @@
     {
       "date": "2026-04-01",
       "value": 2.85
+    },
+    {
+      "date": "2026-07-01",
+      "value": 2.83
     }
   ],
-  "latest_raw_date": "2026-04-01",
-  "latest_raw_value": 2.85,
+  "latest_raw_date": "2026-07-01",
+  "latest_raw_value": 2.83,
   "yoy_observations": [
-    {
-      "date": "2024-07-01",
-      "value": 1.67
-    },
     {
       "date": "2024-10-01",
       "value": 1.51
@@ -111,11 +107,11 @@
     },
     {
       "date": "2025-07-01",
-      "value": 0.94
+      "value": 0.93
     },
     {
       "date": "2025-10-01",
-      "value": 0.69
+      "value": 0.68
     },
     {
       "date": "2026-01-01",
@@ -124,18 +120,18 @@
     {
       "date": "2026-04-01",
       "value": 0.1
+    },
+    {
+      "date": "2026-07-01",
+      "value": -0.11
     }
   ],
-  "latest_yoy_date": "2026-04-01",
-  "latest_yoy_value": 0.1,
+  "latest_yoy_date": "2026-07-01",
+  "latest_yoy_value": -0.11,
   "mom_observations": [],
   "latest_mom_date": "",
   "latest_mom_value": null,
   "observations": [
-    {
-      "date": "2021-07-01",
-      "value": 1.53
-    },
     {
       "date": "2021-10-01",
       "value": 1.57
@@ -166,7 +162,7 @@
     },
     {
       "date": "2023-07-01",
-      "value": 2.95
+      "value": 2.94
     },
     {
       "date": "2023-10-01",
@@ -178,7 +174,7 @@
     },
     {
       "date": "2024-04-01",
-      "value": 3.22
+      "value": 3.23
     },
     {
       "date": "2024-07-01",
@@ -198,11 +194,11 @@
     },
     {
       "date": "2025-07-01",
-      "value": 2.99
+      "value": 2.98
     },
     {
       "date": "2025-10-01",
-      "value": 2.95
+      "value": 2.94
     },
     {
       "date": "2026-01-01",
@@ -211,10 +207,14 @@
     {
       "date": "2026-04-01",
       "value": 2.85
+    },
+    {
+      "date": "2026-07-01",
+      "value": 2.83
     }
   ],
-  "latest_date": "2026-04-01",
-  "latest_value": 2.85,
-  "fetched_at": "2026-10-20T01:09:22.079211Z",
+  "latest_date": "2026-07-01",
+  "latest_value": 2.83,
+  "fetched_at": "2026-12-02T11:40:07.965123Z",
   "count": 20
 }
