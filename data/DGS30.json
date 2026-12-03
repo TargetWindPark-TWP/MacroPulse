@@ -10,10 +10,6 @@
   "source": "Federal Reserve via FRED",
   "raw_observations": [
     {
-      "date": "2015-12-01",
-      "value": 2.97
-    },
-    {
       "date": "2016-01-01",
       "value": 2.86
     },
@@ -536,15 +532,15 @@
     {
       "date": "2026-11-01",
       "value": 5.34
+    },
+    {
+      "date": "2026-12-01",
+      "value": 5.41
     }
   ],
-  "latest_raw_date": "2026-11-30",
-  "latest_raw_value": 5.31,
+  "latest_raw_date": "2026-12-01",
+  "latest_raw_value": 5.41,
   "yoy_observations": [
-    {
-      "date": "2016-12-01",
-      "value": 0.14
-    },
     {
       "date": "2017-01-01",
       "value": 0.16
@@ -1020,15 +1016,15 @@
     {
       "date": "2026-11-01",
       "value": 0.64
+    },
+    {
+      "date": "2026-12-01",
+      "value": 0.61
     }
   ],
-  "latest_yoy_date": "2026-11-01",
-  "latest_yoy_value": 0.64,
+  "latest_yoy_date": "2026-12-01",
+  "latest_yoy_value": 0.61,
   "mom_observations": [
-    {
-      "date": "2016-12-01",
-      "value": 0.25
-    },
     {
       "date": "2017-01-01",
       "value": -0.09
@@ -1504,15 +1500,15 @@
     {
       "date": "2026-11-01",
       "value": -0.13
+    },
+    {
+      "date": "2026-12-01",
+      "value": 0.07
     }
   ],
-  "latest_mom_date": "2026-11-01",
-  "latest_mom_value": -0.13,
+  "latest_mom_date": "2026-12-01",
+  "latest_mom_value": 0.07,
   "observations": [
-    {
-      "date": "2024-11-27",
-      "value": 4.44
-    },
     {
       "date": "2024-11-29",
       "value": 4.36
@@ -3508,10 +3504,14 @@
     {
       "date": "2026-11-30",
       "value": 5.31
+    },
+    {
+      "date": "2026-12-01",
+      "value": 5.41
     }
   ],
-  "latest_date": "2026-11-30",
-  "latest_value": 5.31,
-  "fetched_at": "2026-12-02T11:40:04.348157Z",
+  "latest_date": "2026-12-01",
+  "latest_value": 5.41,
+  "fetched_at": "2026-12-03T15:44:20.520800Z",
   "count": 132
 }

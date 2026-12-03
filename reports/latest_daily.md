@@ -1,17 +1,17 @@
 # 📊 MacroPulse 每日總經速報
 
-> **2026-12-02** · 自動生成 · 資料來源：FRED (St. Louis Fed) + CNN Business
+> **2026-12-03** · 自動生成 · 資料來源：FRED (St. Louis Fed) + CNN Business
 
 ## 🏦 今日利率與殖利率
 
 | 指標 | 最新值 | 說明 |
 |------|--------|------|
 | ⚪ **Fed Funds Rate** | 3.88 % | 聯邦基金利率 |
-| ⚪ **2Y Treasury** | 4.74 % | 2年期公債殖利率 |
-| ⚪ **10Y Treasury** | 4.93 % | 10年期公債殖利率 |
-| ⚪ **30Y Treasury** | 5.31 % | 30年期公債殖利率 |
-| 🟡 **10Y−2Y Spread** | 0.19 % | 殖利率曲線利差（負值=倒掛） |
-| ⚪ **HY Spread** | 3.51 % | 高收益債信用利差 |
+| ⚪ **2Y Treasury** | 4.84 % | 2年期公債殖利率 |
+| ⚪ **10Y Treasury** | 5.06 % | 10年期公債殖利率 |
+| ⚪ **30Y Treasury** | 5.41 % | 30年期公債殖利率 |
+| 🟡 **10Y−2Y Spread** | 0.21 % | 殖利率曲線利差（負值=倒掛） |
+| ⚪ **HY Spread** | 3.48 % | 高收益債信用利差 |
 
 ## 📈 最近公布指標
 
@@ -34,7 +34,7 @@
 | ⚪ Real GDP 實質國內生產毛額 | `GDPC1` | **2.29 % YoY** | +0.10 | ▲ | 2026-07-01 |
 | ⚪ Retail Sales 零售銷售（扣除汽車） | `RSXFS` | **6.79 % YoY** | +0.25 | ▲ | 2026-10-01 |
 | ⚪ Industrial Production 工業生產指數（製造業景氣代理指標） | `INDPRO` | **1.66 % YoY** | -0.01 | ▼ | 2026-10-01 |
-| ⚪ Durable Goods 耐久財訂單 | `DGORDER` | **12.73 % YoY** | +2.61 | ▲ | 2026-10-01 |
+| ⚪ Durable Goods 耐久財訂單 | `DGORDER` | **12.77 % YoY** | +2.62 | ▲ | 2026-10-01 |
 
 
 ### 👷 勞動市場
@@ -43,8 +43,8 @@
 |------|-----------|--------|----------|------|------|
 | ⚪ NFP 非農就業人數 | `PAYEMS` | **165.00 K MoM** | +105.00 | ▲ | 2026-10-01 |
 | 🟡 失業率 Unemployment Rate | `UNRATE` | **4.10 %** | -0.10 | ▼ | 2026-10-01 |
-| ⚪ Initial Claims 初次申請失業救濟金 | `ICSA` | **189000.00 人** | -13000.00 | ▼ | 2026-11-21 |
-| ⚪ Continuing Claims 續領失業救濟金 | `CCSA` | **1697000.00 人** | -95000.00 | ▼ | 2026-11-14 |
+| ⚪ Initial Claims 初次申請失業救濟金 | `ICSA` | **181000.00 人** | -10000.00 | ▼ | 2026-11-28 |
+| ⚪ Continuing Claims 續領失業救濟金 | `CCSA` | **1730000.00 人** | +44000.00 | ▲ | 2026-11-21 |
 | ⚪ Avg Hourly Earnings 平均時薪 | `CES0500000003` | **3.12 % YoY** | -0.04 | ▼ | 2026-10-01 |
 | ⚪ JOLTS 職位空缺數 | `JTSJOL` | **7739.00 K** | +214.00 | ▲ | 2026-10-01 |
 
@@ -54,10 +54,10 @@
 | 指標 | Series ID | 最新值 | 與前期差 | 趨勢 | 日期 |
 |------|-----------|--------|----------|------|------|
 | ⚪ UMich Consumer Sentiment 密大消費者信心 | `UMCSENT` | **48.00 Index** | -0.10 | ▼ | 2026-10-01 |
-| ⚪ VIX 恐慌指數 | `VIXCLS` | **19.26 Index** | -2.70 | ▼ | 2026-12-01 |
+| ⚪ VIX 恐慌指數 | `VIXCLS` | **18.38 Index** | -0.88 | ▼ | 2026-12-02 |
 | ⚪ NFCI 全國金融環境指數 | `NFCI` | **-0.41 Index** | +0.01 | ▲ | 2026-11-27 |
-| ⚪ STLFSI4 聖路易金融壓力指數 | `STLFSI4` | **-0.07 Index** | +0.80 | ▲ | 2026-11-20 |
+| ⚪ STLFSI4 聖路易金融壓力指數 | `STLFSI4` | **-0.14 Index** | -0.07 | ▼ | 2026-11-27 |
 
 
 ---
-*自動生成於 2026-12-02 17:45 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
+*自動生成於 2026-12-03 15:44 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*

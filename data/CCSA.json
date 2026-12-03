@@ -10,10 +10,6 @@
   "source": "DOL via FRED",
   "raw_observations": [
     {
-      "date": "2024-11-23",
-      "value": 1866000.0
-    },
-    {
       "date": "2024-11-30",
       "value": 1859000.0
     },
@@ -423,16 +419,16 @@
     },
     {
       "date": "2026-11-14",
-      "value": 1697000.0
+      "value": 1686000.0
+    },
+    {
+      "date": "2026-11-21",
+      "value": 1730000.0
     }
   ],
-  "latest_raw_date": "2026-11-14",
-  "latest_raw_value": 1697000.0,
+  "latest_raw_date": "2026-11-21",
+  "latest_raw_value": 1730000.0,
   "yoy_observations": [
-    {
-      "date": "2025-02-15",
-      "value": -0.911
-    },
     {
       "date": "2025-02-22",
       "value": 1.614
@@ -795,16 +791,16 @@
     },
     {
       "date": "2026-11-14",
-      "value": -4.394
+      "value": -5.014
+    },
+    {
+      "date": "2026-11-21",
+      "value": -1.983
     }
   ],
-  "latest_yoy_date": "2026-11-14",
-  "latest_yoy_value": -4.394,
+  "latest_yoy_date": "2026-11-21",
+  "latest_yoy_value": -1.983,
   "mom_observations": [
-    {
-      "date": "2024-11-30",
-      "value": -0.375
-    },
     {
       "date": "2024-12-07",
       "value": 0.323
@@ -1211,16 +1207,16 @@
     },
     {
       "date": "2026-11-14",
-      "value": -5.301
+      "value": -5.915
+    },
+    {
+      "date": "2026-11-21",
+      "value": 2.61
     }
   ],
-  "latest_mom_date": "2026-11-14",
-  "latest_mom_value": -5.301,
+  "latest_mom_date": "2026-11-21",
+  "latest_mom_value": 2.61,
   "observations": [
-    {
-      "date": "2024-11-23",
-      "value": 1866000.0
-    },
     {
       "date": "2024-11-30",
       "value": 1859000.0
@@ -1631,11 +1627,15 @@
     },
     {
       "date": "2026-11-14",
-      "value": 1697000.0
+      "value": 1686000.0
+    },
+    {
+      "date": "2026-11-21",
+      "value": 1730000.0
     }
   ],
-  "latest_date": "2026-11-14",
-  "latest_value": 1697000.0,
-  "fetched_at": "2026-11-25T22:05:16.779722Z",
+  "latest_date": "2026-11-21",
+  "latest_value": 1730000.0,
+  "fetched_at": "2026-12-03T15:44:09.233402Z",
   "count": 104
 }
