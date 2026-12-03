@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:44:27.727570Z",
+  "generated_at": "2026-12-03T21:42:38.080027Z",
   "indicators": [
     {
       "id": "CPIAUCSL",
@@ -338,13 +338,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-01",
-      "latest_value": 4.84,
-      "prev_value": 4.74,
-      "change": 0.1,
+      "latest_date": "2026-12-02",
+      "latest_value": 4.86,
+      "prev_value": 4.84,
+      "change": 0.02,
       "signal": "⚪",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-03T15:44:18.226809Z"
+      "updated_at": "2026-12-03T21:42:29.285944Z"
     },
     {
       "id": "DGS10",
@@ -353,13 +353,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-01",
-      "latest_value": 5.06,
-      "prev_value": 4.93,
-      "change": 0.13,
+      "latest_date": "2026-12-02",
+      "latest_value": 5.07,
+      "prev_value": 5.06,
+      "change": 0.01,
       "signal": "⚪",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-03T15:44:19.140828Z"
+      "updated_at": "2026-12-03T21:42:30.514437Z"
     },
     {
       "id": "DGS30",
@@ -368,13 +368,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-01",
-      "latest_value": 5.41,
-      "prev_value": 5.31,
-      "change": 0.1,
+      "latest_date": "2026-12-02",
+      "latest_value": 5.42,
+      "prev_value": 5.41,
+      "change": 0.01,
       "signal": "⚪",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-03T15:44:20.520800Z"
+      "updated_at": "2026-12-03T21:42:31.385575Z"
     },
     {
       "id": "T10Y2Y",
@@ -398,13 +398,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "weekly",
-      "latest_date": "2026-11-25",
+      "latest_date": "2026-12-03",
       "latest_value": 7.21,
-      "prev_value": 7.28,
-      "change": -0.07,
+      "prev_value": 7.21,
+      "change": 0.0,
       "signal": "⚪",
       "source": "Freddie Mac via FRED",
-      "updated_at": "2026-11-25T22:05:29.548447Z"
+      "updated_at": "2026-12-03T21:42:32.992637Z"
     },
     {
       "id": "DRCCLACBS",

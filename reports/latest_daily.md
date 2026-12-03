@@ -7,9 +7,9 @@
 | 指標 | 最新值 | 說明 |
 |------|--------|------|
 | ⚪ **Fed Funds Rate** | 3.88 % | 聯邦基金利率 |
-| ⚪ **2Y Treasury** | 4.84 % | 2年期公債殖利率 |
-| ⚪ **10Y Treasury** | 5.06 % | 10年期公債殖利率 |
-| ⚪ **30Y Treasury** | 5.41 % | 30年期公債殖利率 |
+| ⚪ **2Y Treasury** | 4.86 % | 2年期公債殖利率 |
+| ⚪ **10Y Treasury** | 5.07 % | 10年期公債殖利率 |
+| ⚪ **30Y Treasury** | 5.42 % | 30年期公債殖利率 |
 | 🟡 **10Y−2Y Spread** | 0.21 % | 殖利率曲線利差（負值=倒掛） |
 | ⚪ **HY Spread** | 3.48 % | 高收益債信用利差 |
 
@@ -60,4 +60,4 @@
 
 
 ---
-*自動生成於 2026-12-03 15:44 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
+*自動生成於 2026-12-03 21:42 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
