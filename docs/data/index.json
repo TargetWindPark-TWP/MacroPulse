@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:42:38.080027Z",
+  "generated_at": "2026-12-04T08:05:47.647848Z",
   "indicators": [
     {
       "id": "CPIAUCSL",
@@ -383,13 +383,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-02",
-      "latest_value": 0.21,
-      "prev_value": 0.22,
-      "change": -0.01,
+      "latest_date": "2026-12-03",
+      "latest_value": 0.22,
+      "prev_value": 0.21,
+      "change": 0.01,
       "signal": "🟡",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-03T15:44:21.450156Z"
+      "updated_at": "2026-12-04T08:05:41.405288Z"
     },
     {
       "id": "MORTGAGE30US",
