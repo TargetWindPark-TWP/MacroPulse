@@ -1,11 +1,9 @@
 {
-  "run_at": "2026-12-04T08:05:49.698150Z",
+  "run_at": "2026-12-04T11:11:24.401865Z",
   "mode": "daily,monthly_early",
   "targets": 33,
-  "updated": 1,
-  "updated_ids": [
-    "T10Y2Y"
-  ],
+  "updated": 0,
+  "updated_ids": [],
   "alerts": 4,
   "errors": 0
 }
