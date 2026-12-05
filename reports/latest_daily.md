@@ -1,6 +1,6 @@
 # 📊 MacroPulse 每日總經速報
 
-> **2026-12-04** · 自動生成 · 資料來源：FRED (St. Louis Fed) + CNN Business
+> **2026-12-05** · 自動生成 · 資料來源：FRED (St. Louis Fed) + CNN Business
 
 ## 🏦 今日利率與殖利率
 
@@ -8,7 +8,7 @@
 |------|--------|------|
 | ⚪ **Fed Funds Rate** | 3.88 % | 聯邦基金利率 |
 | ⚪ **2Y Treasury** | 4.86 % | 2年期公債殖利率 |
-| ⚪ **10Y Treasury** | 5.07 % | 10年期公債殖利率 |
+| ⚪ **10Y Treasury** | 5.08 % | 10年期公債殖利率 |
 | ⚪ **30Y Treasury** | 5.42 % | 30年期公債殖利率 |
 | 🟡 **10Y−2Y Spread** | 0.22 % | 殖利率曲線利差（負值=倒掛） |
 | ⚪ **HY Spread** | 3.48 % | 高收益債信用利差 |
@@ -41,11 +41,11 @@
 
 | 指標 | Series ID | 最新值 | 與前期差 | 趨勢 | 日期 |
 |------|-----------|--------|----------|------|------|
-| ⚪ NFP 非農就業人數 | `PAYEMS` | **165.00 K MoM** | +105.00 | ▲ | 2026-10-01 |
-| 🟡 失業率 Unemployment Rate | `UNRATE` | **4.10 %** | -0.10 | ▼ | 2026-10-01 |
+| ⚪ NFP 非農就業人數 | `PAYEMS` | **-6.00 K MoM** | -150.00 | ▼ | 2026-11-01 |
+| 🟢 失業率 Unemployment Rate | `UNRATE` | **4.00 %** | -0.10 | ▼ | 2026-11-01 |
 | ⚪ Initial Claims 初次申請失業救濟金 | `ICSA` | **181000.00 人** | -10000.00 | ▼ | 2026-11-28 |
 | ⚪ Continuing Claims 續領失業救濟金 | `CCSA` | **1730000.00 人** | +44000.00 | ▲ | 2026-11-21 |
-| ⚪ Avg Hourly Earnings 平均時薪 | `CES0500000003` | **3.12 % YoY** | -0.04 | ▼ | 2026-10-01 |
+| ⚪ Avg Hourly Earnings 平均時薪 | `CES0500000003` | **2.97 % YoY** | -0.20 | ▼ | 2026-11-01 |
 | ⚪ JOLTS 職位空缺數 | `JTSJOL` | **7739.00 K** | +214.00 | ▲ | 2026-10-01 |
 
 
@@ -54,10 +54,10 @@
 | 指標 | Series ID | 最新值 | 與前期差 | 趨勢 | 日期 |
 |------|-----------|--------|----------|------|------|
 | ⚪ UMich Consumer Sentiment 密大消費者信心 | `UMCSENT` | **48.00 Index** | -0.10 | ▼ | 2026-10-01 |
-| ⚪ VIX 恐慌指數 | `VIXCLS` | **18.38 Index** | -0.88 | ▼ | 2026-12-02 |
+| ⚪ VIX 恐慌指數 | `VIXCLS` | **18.46 Index** | +0.08 | ▲ | 2026-12-03 |
 | ⚪ NFCI 全國金融環境指數 | `NFCI` | **-0.41 Index** | +0.01 | ▲ | 2026-11-27 |
 | ⚪ STLFSI4 聖路易金融壓力指數 | `STLFSI4` | **-0.14 Index** | -0.07 | ▼ | 2026-11-27 |
 
 
 ---
-*自動生成於 2026-12-04 08:05 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
+*自動生成於 2026-12-05 03:44 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
