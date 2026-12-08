@@ -1,12 +1,9 @@
 {
-  "run_at": "2026-12-05T03:45:01.300974Z",
-  "mode": "daily,monthly_early",
+  "run_at": "2026-12-08T07:50:03.350303Z",
+  "mode": "daily",
   "targets": 33,
-  "updated": 10,
+  "updated": 7,
   "updated_ids": [
-    "PAYEMS",
-    "UNRATE",
-    "CES0500000003",
     "VIXCLS",
     "BAMLC0A0CM",
     "DGS2",
