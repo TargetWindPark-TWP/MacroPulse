@@ -1,20 +1,22 @@
 {
-  "run_at": "2026-12-10T10:41:03.271253Z",
-  "mode": "daily,monthly_mid,weekly",
+  "run_at": "2026-12-11T06:02:32.692970Z",
+  "mode": "daily,monthly_mid",
   "targets": 33,
-  "updated": 10,
+  "updated": 12,
   "updated_ids": [
+    "CPIAUCSL",
+    "CPILFESL",
+    "ICSA",
+    "CCSA",
     "VIXCLS",
-    "NFCI",
-    "STLFSI4",
     "BAMLC0A0CM",
     "DGS2",
     "DGS10",
     "DGS30",
     "T10Y2Y",
-    "BAMLH0A0HYM2",
-    "EXHOSLUSM495S"
+    "MORTGAGE30US",
+    "BAMLH0A0HYM2"
   ],
-  "alerts": 5,
+  "alerts": 4,
   "errors": 0
 }
