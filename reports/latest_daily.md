@@ -23,8 +23,8 @@
 | 🟡 Core CPI 核心消費者物價指數 | `CPILFESL` | **2.93 % YoY** | +0.06 | ▲ | 2026-11-01 |
 | 🔴 PCE 個人消費支出物價指數 | `PCEPI` | **3.85 % YoY** | +0.18 | ▲ | 2026-10-01 |
 | 🟡 Core PCE 核心個人消費支出物價指數 | `PCEPILFE` | **3.26 % YoY** | +0.12 | ▲ | 2026-10-01 |
-| 🔴 PPI 生產者物價指數 | `PPIACO` | **12.79 % YoY** | +0.42 | ▲ | 2026-10-01 |
-| 🔴 WPI / Core PPI 躉售物價指數 | `PPIFIS` | **6.52 % YoY** | +0.23 | ▲ | 2026-10-01 |
+| 🔴 PPI 生產者物價指數 | `PPIACO` | **11.05 % YoY** | -2.29 | ▼ | 2026-11-01 |
+| 🔴 WPI / Core PPI 躉售物價指數 | `PPIFIS` | **5.74 % YoY** | -0.57 | ▼ | 2026-11-01 |
 
 
 ### 📈 經濟成長
@@ -54,10 +54,10 @@
 | 指標 | Series ID | 最新值 | 與前期差 | 趨勢 | 日期 |
 |------|-----------|--------|----------|------|------|
 | ⚪ UMich Consumer Sentiment 密大消費者信心 | `UMCSENT` | **48.00 Index** | -0.10 | ▼ | 2026-10-01 |
-| ⚪ VIX 恐慌指數 | `VIXCLS` | **23.25 Index** | -2.98 | ▼ | 2026-12-11 |
+| ⚪ VIX 恐慌指數 | `VIXCLS` | **24.61 Index** | +1.36 | ▲ | 2026-12-14 |
 | ⚪ NFCI 全國金融環境指數 | `NFCI` | **-0.42 Index** | +0.00 | ▲ | 2026-12-04 |
 | ⚪ STLFSI4 聖路易金融壓力指數 | `STLFSI4` | **-0.45 Index** | -0.31 | ▼ | 2026-12-04 |
 
 
 ---
-*自動生成於 2026-12-15 10:26 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
+*自動生成於 2026-12-15 16:10 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*

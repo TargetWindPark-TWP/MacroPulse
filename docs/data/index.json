@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:26:23.507370Z",
+  "generated_at": "2026-12-15T16:10:15.804157Z",
   "indicators": [
     {
       "id": "CPIAUCSL",
@@ -68,13 +68,13 @@
       "category": "inflation",
       "unit": "% YoY",
       "frequency": "monthly",
-      "latest_date": "2026-10-01",
-      "latest_value": 12.79,
-      "prev_value": 12.371,
-      "change": 0.419,
+      "latest_date": "2026-11-01",
+      "latest_value": 11.055,
+      "prev_value": 13.343,
+      "change": -2.288,
       "signal": "🔴",
       "source": "BLS via FRED",
-      "updated_at": "2026-11-13T20:10:04.433861Z"
+      "updated_at": "2026-12-15T16:09:50.402482Z"
     },
     {
       "id": "PPIFIS",
@@ -83,13 +83,13 @@
       "category": "inflation",
       "unit": "% YoY",
       "frequency": "monthly",
-      "latest_date": "2026-10-01",
-      "latest_value": 6.524,
-      "prev_value": 6.292,
-      "change": 0.232,
+      "latest_date": "2026-11-01",
+      "latest_value": 5.744,
+      "prev_value": 6.31,
+      "change": -0.566,
       "signal": "🔴",
       "source": "BLS via FRED",
-      "updated_at": "2026-11-13T20:10:05.621632Z"
+      "updated_at": "2026-12-15T16:09:51.242566Z"
     },
     {
       "id": "GDPC1",
@@ -263,13 +263,13 @@
       "category": "sentiment",
       "unit": "Index",
       "frequency": "daily",
-      "latest_date": "2026-12-11",
-      "latest_value": 23.25,
-      "prev_value": 26.23,
-      "change": -2.98,
+      "latest_date": "2026-12-14",
+      "latest_value": 24.61,
+      "prev_value": 23.25,
+      "change": 1.36,
       "signal": "⚪",
       "source": "CBOE via FRED",
-      "updated_at": "2026-12-15T10:26:09.589671Z"
+      "updated_at": "2026-12-15T16:10:01.914642Z"
     },
     {
       "id": "NFCI",
