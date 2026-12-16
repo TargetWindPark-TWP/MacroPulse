@@ -7,11 +7,11 @@
 | 指標 | 最新值 | 說明 |
 |------|--------|------|
 | ⚪ **Fed Funds Rate** | 3.88 % | 聯邦基金利率 |
-| ⚪ **2Y Treasury** | 4.72 % | 2年期公債殖利率 |
-| ⚪ **10Y Treasury** | 4.86 % | 10年期公債殖利率 |
+| ⚪ **2Y Treasury** | 4.67 % | 2年期公債殖利率 |
+| ⚪ **10Y Treasury** | 4.84 % | 10年期公債殖利率 |
 | ⚪ **30Y Treasury** | 5.24 % | 30年期公債殖利率 |
 | 🟡 **10Y−2Y Spread** | 0.17 % | 殖利率曲線利差（負值=倒掛） |
-| ⚪ **HY Spread** | 3.85 % | 高收益債信用利差 |
+| ⚪ **HY Spread** | 3.91 % | 高收益債信用利差 |
 
 ## 📈 最近公布指標
 
@@ -32,8 +32,8 @@
 | 指標 | Series ID | 最新值 | 與前期差 | 趨勢 | 日期 |
 |------|-----------|--------|----------|------|------|
 | ⚪ Real GDP 實質國內生產毛額 | `GDPC1` | **2.29 % YoY** | +0.10 | ▲ | 2026-07-01 |
-| ⚪ Retail Sales 零售銷售（扣除汽車） | `RSXFS` | **6.79 % YoY** | +0.25 | ▲ | 2026-10-01 |
-| ⚪ Industrial Production 工業生產指數（製造業景氣代理指標） | `INDPRO` | **1.66 % YoY** | -0.01 | ▼ | 2026-10-01 |
+| ⚪ Retail Sales 零售銷售（扣除汽車） | `RSXFS` | **6.03 % YoY** | -0.78 | ▼ | 2026-11-01 |
+| ⚪ Industrial Production 工業生產指數（製造業景氣代理指標） | `INDPRO` | **1.84 % YoY** | +0.01 | ▲ | 2026-11-01 |
 | ⚪ Durable Goods 耐久財訂單 | `DGORDER` | **12.77 % YoY** | +2.62 | ▲ | 2026-10-01 |
 
 
@@ -54,10 +54,10 @@
 | 指標 | Series ID | 最新值 | 與前期差 | 趨勢 | 日期 |
 |------|-----------|--------|----------|------|------|
 | ⚪ UMich Consumer Sentiment 密大消費者信心 | `UMCSENT` | **48.00 Index** | -0.10 | ▼ | 2026-10-01 |
-| ⚪ VIX 恐慌指數 | `VIXCLS` | **24.61 Index** | +1.36 | ▲ | 2026-12-14 |
-| ⚪ NFCI 全國金融環境指數 | `NFCI` | **-0.42 Index** | +0.00 | ▲ | 2026-12-04 |
-| ⚪ STLFSI4 聖路易金融壓力指數 | `STLFSI4` | **-0.45 Index** | -0.31 | ▼ | 2026-12-04 |
+| ⚪ VIX 恐慌指數 | `VIXCLS` | **25.40 Index** | +0.79 | ▲ | 2026-12-15 |
+| ⚪ NFCI 全國金融環境指數 | `NFCI` | **-0.43 Index** | -0.00 | ▼ | 2026-12-11 |
+| ⚪ STLFSI4 聖路易金融壓力指數 | `STLFSI4` | **-0.22 Index** | +0.23 | ▲ | 2026-12-11 |
 
 
 ---
-*自動生成於 2026-12-16 06:13 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
+*自動生成於 2026-12-16 21:28 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
