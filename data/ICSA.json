@@ -10,10 +10,6 @@
   "source": "DOL via FRED",
   "raw_observations": [
     {
-      "date": "2024-12-14",
-      "value": 222000.0
-    },
-    {
       "date": "2024-12-21",
       "value": 219000.0
     },
@@ -423,16 +419,16 @@
     },
     {
       "date": "2026-12-05",
-      "value": 193000.0
+      "value": 195000.0
+    },
+    {
+      "date": "2026-12-12",
+      "value": 181000.0
     }
   ],
-  "latest_raw_date": "2026-12-05",
-  "latest_raw_value": 193000.0,
+  "latest_raw_date": "2026-12-12",
+  "latest_raw_value": 181000.0,
   "yoy_observations": [
-    {
-      "date": "2025-03-08",
-      "value": 0.0
-    },
     {
       "date": "2025-03-15",
       "value": 2.74
@@ -795,16 +791,16 @@
     },
     {
       "date": "2026-12-05",
-      "value": -2.525
+      "value": -1.515
+    },
+    {
+      "date": "2026-12-12",
+      "value": -8.586
     }
   ],
-  "latest_yoy_date": "2026-12-05",
-  "latest_yoy_value": -2.525,
+  "latest_yoy_date": "2026-12-12",
+  "latest_yoy_value": -8.586,
   "mom_observations": [
-    {
-      "date": "2024-12-21",
-      "value": -1.351
-    },
     {
       "date": "2024-12-28",
       "value": -3.196
@@ -1211,16 +1207,16 @@
     },
     {
       "date": "2026-12-05",
-      "value": 6.63
+      "value": 7.735
+    },
+    {
+      "date": "2026-12-12",
+      "value": -7.179
     }
   ],
-  "latest_mom_date": "2026-12-05",
-  "latest_mom_value": 6.63,
+  "latest_mom_date": "2026-12-12",
+  "latest_mom_value": -7.179,
   "observations": [
-    {
-      "date": "2024-12-14",
-      "value": 222000.0
-    },
     {
       "date": "2024-12-21",
       "value": 219000.0
@@ -1631,11 +1627,15 @@
     },
     {
       "date": "2026-12-05",
-      "value": 193000.0
+      "value": 195000.0
+    },
+    {
+      "date": "2026-12-12",
+      "value": 181000.0
     }
   ],
-  "latest_date": "2026-12-05",
-  "latest_value": 193000.0,
-  "fetched_at": "2026-12-11T06:01:51.860275Z",
+  "latest_date": "2026-12-12",
+  "latest_value": 181000.0,
+  "fetched_at": "2026-12-17T17:59:39.695376Z",
   "count": 104
 }

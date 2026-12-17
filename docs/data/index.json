@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:41:50.689906Z",
+  "generated_at": "2026-12-17T17:59:59.352162Z",
   "indicators": [
     {
       "id": "CPIAUCSL",
@@ -188,13 +188,13 @@
       "category": "labor",
       "unit": "人",
       "frequency": "weekly",
-      "latest_date": "2026-12-05",
-      "latest_value": 193000.0,
-      "prev_value": 181000.0,
-      "change": 12000.0,
+      "latest_date": "2026-12-12",
+      "latest_value": 181000.0,
+      "prev_value": 195000.0,
+      "change": -14000.0,
       "signal": "⚪",
       "source": "DOL via FRED",
-      "updated_at": "2026-12-11T06:01:51.860275Z"
+      "updated_at": "2026-12-17T17:59:39.695376Z"
     },
     {
       "id": "CCSA",
@@ -203,13 +203,13 @@
       "category": "labor",
       "unit": "人",
       "frequency": "weekly",
-      "latest_date": "2026-11-28",
-      "latest_value": 1661000.0,
-      "prev_value": 1712000.0,
-      "change": -51000.0,
+      "latest_date": "2026-12-05",
+      "latest_value": 1683000.0,
+      "prev_value": 1653000.0,
+      "change": 30000.0,
       "signal": "⚪",
       "source": "DOL via FRED",
-      "updated_at": "2026-12-11T06:01:52.712028Z"
+      "updated_at": "2026-12-17T17:59:40.623765Z"
     },
     {
       "id": "CES0500000003",
@@ -263,13 +263,13 @@
       "category": "sentiment",
       "unit": "Index",
       "frequency": "daily",
-      "latest_date": "2026-12-15",
-      "latest_value": 25.4,
-      "prev_value": 24.61,
-      "change": 0.79,
+      "latest_date": "2026-12-16",
+      "latest_value": 23.77,
+      "prev_value": 25.4,
+      "change": -1.63,
       "signal": "⚪",
       "source": "CBOE via FRED",
-      "updated_at": "2026-12-16T21:28:20.120016Z"
+      "updated_at": "2026-12-17T17:59:44.487889Z"
     },
     {
       "id": "NFCI",
@@ -308,13 +308,13 @@
       "category": "credit",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-15",
+      "latest_date": "2026-12-16",
       "latest_value": 1.03,
-      "prev_value": 1.01,
-      "change": 0.02,
+      "prev_value": 1.03,
+      "change": 0.0,
       "signal": "⚪",
       "source": "ICE via FRED",
-      "updated_at": "2026-12-16T21:28:23.045166Z"
+      "updated_at": "2026-12-17T17:59:47.707416Z"
     },
     {
       "id": "FEDFUNDS",
@@ -398,13 +398,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "weekly",
-      "latest_date": "2026-12-10",
-      "latest_value": 7.23,
-      "prev_value": 7.21,
-      "change": 0.02,
+      "latest_date": "2026-12-17",
+      "latest_value": 7.15,
+      "prev_value": 7.23,
+      "change": -0.08,
       "signal": "⚪",
       "source": "Freddie Mac via FRED",
-      "updated_at": "2026-12-11T06:02:18.170900Z"
+      "updated_at": "2026-12-17T17:59:53.526900Z"
     },
     {
       "id": "DRCCLACBS",
@@ -443,13 +443,13 @@
       "category": "credit",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-15",
-      "latest_value": 3.91,
-      "prev_value": 3.85,
-      "change": 0.06,
+      "latest_date": "2026-12-16",
+      "latest_value": 3.89,
+      "prev_value": 3.91,
+      "change": -0.02,
       "signal": "⚪",
       "source": "ICE via FRED",
-      "updated_at": "2026-12-16T21:28:31.297016Z"
+      "updated_at": "2026-12-17T17:59:56.570520Z"
     },
     {
       "id": "HOUST",
@@ -458,13 +458,13 @@
       "category": "housing",
       "unit": "K",
       "frequency": "monthly",
-      "latest_date": "2026-10-01",
-      "latest_value": 1309.0,
-      "prev_value": 1191.0,
-      "change": 118.0,
+      "latest_date": "2026-11-01",
+      "latest_value": 1191.0,
+      "prev_value": 1282.0,
+      "change": -91.0,
       "signal": "⚪",
       "source": "Census via FRED",
-      "updated_at": "2026-11-19T03:45:58.311890Z"
+      "updated_at": "2026-12-17T17:59:57.499029Z"
     },
     {
       "id": "HSN1F",
