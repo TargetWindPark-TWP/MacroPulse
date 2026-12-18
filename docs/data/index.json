@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:59:59.352162Z",
+  "generated_at": "2026-12-18T01:39:27.883448Z",
   "indicators": [
     {
       "id": "CPIAUCSL",
@@ -338,13 +338,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-15",
-      "latest_value": 4.67,
-      "prev_value": 4.72,
-      "change": -0.05,
+      "latest_date": "2026-12-16",
+      "latest_value": 4.71,
+      "prev_value": 4.67,
+      "change": 0.04,
       "signal": "⚪",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-16T21:28:24.774926Z"
+      "updated_at": "2026-12-18T01:39:19.092802Z"
     },
     {
       "id": "DGS10",
@@ -353,13 +353,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-15",
-      "latest_value": 4.84,
-      "prev_value": 4.86,
-      "change": -0.02,
+      "latest_date": "2026-12-16",
+      "latest_value": 4.9,
+      "prev_value": 4.84,
+      "change": 0.06,
       "signal": "⚪",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-16T21:28:25.760044Z"
+      "updated_at": "2026-12-18T01:39:20.012597Z"
     },
     {
       "id": "DGS30",
@@ -368,13 +368,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-15",
-      "latest_value": 5.24,
+      "latest_date": "2026-12-16",
+      "latest_value": 5.3,
       "prev_value": 5.24,
-      "change": 0.0,
+      "change": 0.06,
       "signal": "⚪",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-16T21:28:26.589273Z"
+      "updated_at": "2026-12-18T01:39:20.907332Z"
     },
     {
       "id": "T10Y2Y",
@@ -383,13 +383,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-16",
-      "latest_value": 0.19,
-      "prev_value": 0.17,
-      "change": 0.02,
+      "latest_date": "2026-12-17",
+      "latest_value": 0.18,
+      "prev_value": 0.19,
+      "change": -0.01,
       "signal": "🟡",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-17T02:41:44.415493Z"
+      "updated_at": "2026-12-18T01:39:21.751928Z"
     },
     {
       "id": "MORTGAGE30US",

@@ -538,8 +538,8 @@
       "value": 5.34
     }
   ],
-  "latest_raw_date": "2026-12-15",
-  "latest_raw_value": 5.24,
+  "latest_raw_date": "2026-12-16",
+  "latest_raw_value": 5.3,
   "yoy_observations": [
     {
       "date": "2017-01-01",
@@ -1509,10 +1509,6 @@
   "latest_mom_date": "2026-12-01",
   "latest_mom_value": 0.0,
   "observations": [
-    {
-      "date": "2024-12-13",
-      "value": 4.61
-    },
     {
       "date": "2024-12-16",
       "value": 4.6
@@ -3508,10 +3504,14 @@
     {
       "date": "2026-12-15",
       "value": 5.24
+    },
+    {
+      "date": "2026-12-16",
+      "value": 5.3
     }
   ],
-  "latest_date": "2026-12-15",
-  "latest_value": 5.24,
-  "fetched_at": "2026-12-16T21:28:26.589273Z",
+  "latest_date": "2026-12-16",
+  "latest_value": 5.3,
+  "fetched_at": "2026-12-18T01:39:20.907332Z",
   "count": 132
 }

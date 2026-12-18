@@ -535,11 +535,11 @@
     },
     {
       "date": "2026-12-01",
-      "value": 4.79
+      "value": 4.78
     }
   ],
-  "latest_raw_date": "2026-12-15",
-  "latest_raw_value": 4.67,
+  "latest_raw_date": "2026-12-16",
+  "latest_raw_value": 4.71,
   "yoy_observations": [
     {
       "date": "2017-01-01",
@@ -1019,11 +1019,11 @@
     },
     {
       "date": "2026-12-01",
-      "value": 1.29
+      "value": 1.28
     }
   ],
   "latest_yoy_date": "2026-12-01",
-  "latest_yoy_value": 1.29,
+  "latest_yoy_value": 1.28,
   "mom_observations": [
     {
       "date": "2017-01-01",
@@ -1503,16 +1503,12 @@
     },
     {
       "date": "2026-12-01",
-      "value": 0.11
+      "value": 0.1
     }
   ],
   "latest_mom_date": "2026-12-01",
-  "latest_mom_value": 0.11,
+  "latest_mom_value": 0.1,
   "observations": [
-    {
-      "date": "2024-12-13",
-      "value": 4.25
-    },
     {
       "date": "2024-12-16",
       "value": 4.25
@@ -3508,10 +3504,14 @@
     {
       "date": "2026-12-15",
       "value": 4.67
+    },
+    {
+      "date": "2026-12-16",
+      "value": 4.71
     }
   ],
-  "latest_date": "2026-12-15",
-  "latest_value": 4.67,
-  "fetched_at": "2026-12-16T21:28:24.774926Z",
+  "latest_date": "2026-12-16",
+  "latest_value": 4.71,
+  "fetched_at": "2026-12-18T01:39:19.092802Z",
   "count": 132
 }
