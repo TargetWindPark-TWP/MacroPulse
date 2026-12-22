@@ -11,7 +11,7 @@
 | ⚪ **10Y Treasury** | 4.98 % | 10年期公債殖利率 |
 | ⚪ **30Y Treasury** | 5.37 % | 30年期公債殖利率 |
 | 🟡 **10Y−2Y Spread** | 0.16 % | 殖利率曲線利差（負值=倒掛） |
-| ⚪ **HY Spread** | 3.65 % | 高收益債信用利差 |
+| ⚪ **HY Spread** | 3.57 % | 高收益債信用利差 |
 
 ## 📈 最近公布指標
 
@@ -54,10 +54,10 @@
 | 指標 | Series ID | 最新值 | 與前期差 | 趨勢 | 日期 |
 |------|-----------|--------|----------|------|------|
 | ⚪ UMich Consumer Sentiment 密大消費者信心 | `UMCSENT` | **51.50 Index** | +3.50 | ▲ | 2026-11-01 |
-| ⚪ VIX 恐慌指數 | `VIXCLS` | **17.39 Index** | -2.99 | ▼ | 2026-12-18 |
+| ⚪ VIX 恐慌指數 | `VIXCLS` | **17.00 Index** | -0.39 | ▼ | 2026-12-21 |
 | ⚪ NFCI 全國金融環境指數 | `NFCI` | **-0.43 Index** | -0.00 | ▼ | 2026-12-11 |
 | ⚪ STLFSI4 聖路易金融壓力指數 | `STLFSI4` | **-0.22 Index** | +0.23 | ▲ | 2026-12-11 |
 
 
 ---
-*自動生成於 2026-12-22 03:27 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
+*自動生成於 2026-12-22 19:46 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
