@@ -10,10 +10,6 @@
   "source": "Census via FRED",
   "raw_observations": [
     {
-      "date": "2015-11-01",
-      "value": 224319.0
-    },
-    {
       "date": "2015-12-01",
       "value": 217570.0
     },
@@ -535,16 +531,16 @@
     },
     {
       "date": "2026-10-01",
-      "value": 346848.0
+      "value": 346253.0
+    },
+    {
+      "date": "2026-11-01",
+      "value": 340567.0
     }
   ],
-  "latest_raw_date": "2026-10-01",
-  "latest_raw_value": 346848.0,
+  "latest_raw_date": "2026-11-01",
+  "latest_raw_value": 340567.0,
   "yoy_observations": [
-    {
-      "date": "2016-11-01",
-      "value": -3.551
-    },
     {
       "date": "2016-12-01",
       "value": 0.899
@@ -1019,16 +1015,16 @@
     },
     {
       "date": "2026-10-01",
-      "value": 12.77
+      "value": 12.577
+    },
+    {
+      "date": "2026-11-01",
+      "value": 5.014
     }
   ],
-  "latest_yoy_date": "2026-10-01",
-  "latest_yoy_value": 12.77,
+  "latest_yoy_date": "2026-11-01",
+  "latest_yoy_value": 5.014,
   "mom_observations": [
-    {
-      "date": "2016-11-01",
-      "value": -7.328
-    },
     {
       "date": "2016-12-01",
       "value": 1.466
@@ -1503,16 +1499,16 @@
     },
     {
       "date": "2026-10-01",
-      "value": 0.239
+      "value": 0.067
+    },
+    {
+      "date": "2026-11-01",
+      "value": -1.642
     }
   ],
-  "latest_mom_date": "2026-10-01",
-  "latest_mom_value": 0.239,
+  "latest_mom_date": "2026-11-01",
+  "latest_mom_value": -1.642,
   "observations": [
-    {
-      "date": "2016-11-01",
-      "value": -3.551
-    },
     {
       "date": "2016-12-01",
       "value": 0.899
@@ -1987,11 +1983,15 @@
     },
     {
       "date": "2026-10-01",
-      "value": 12.77
+      "value": 12.577
+    },
+    {
+      "date": "2026-11-01",
+      "value": 5.014
     }
   ],
-  "latest_date": "2026-10-01",
-  "latest_value": 12.77,
-  "fetched_at": "2026-12-03T15:44:05.604285Z",
+  "latest_date": "2026-11-01",
+  "latest_value": 5.014,
+  "fetched_at": "2026-12-23T19:25:37.214784Z",
   "count": 132
 }

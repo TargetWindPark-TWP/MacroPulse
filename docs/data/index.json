@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:46:07.643507Z",
+  "generated_at": "2026-12-23T19:25:59.313577Z",
   "indicators": [
     {
       "id": "CPIAUCSL",
@@ -38,13 +38,13 @@
       "category": "inflation",
       "unit": "% YoY",
       "frequency": "monthly",
-      "latest_date": "2026-10-01",
-      "latest_value": 3.845,
-      "prev_value": 3.669,
-      "change": 0.176,
+      "latest_date": "2026-11-01",
+      "latest_value": 3.75,
+      "prev_value": 3.899,
+      "change": -0.149,
       "signal": "🔴",
       "source": "BEA via FRED",
-      "updated_at": "2026-11-25T22:05:06.058721Z"
+      "updated_at": "2026-12-23T19:25:30.597018Z"
     },
     {
       "id": "PCEPILFE",
@@ -53,13 +53,13 @@
       "category": "inflation",
       "unit": "% YoY",
       "frequency": "monthly",
-      "latest_date": "2026-10-01",
-      "latest_value": 3.261,
-      "prev_value": 3.142,
-      "change": 0.119,
+      "latest_date": "2026-11-01",
+      "latest_value": 3.413,
+      "prev_value": 3.32,
+      "change": 0.093,
       "signal": "🟡",
       "source": "BEA via FRED",
-      "updated_at": "2026-11-25T22:05:06.968746Z"
+      "updated_at": "2026-12-23T19:25:31.554808Z"
     },
     {
       "id": "PPIACO",
@@ -99,12 +99,12 @@
       "unit": "% YoY",
       "frequency": "quarterly",
       "latest_date": "2026-07-01",
-      "latest_value": 2.29,
+      "latest_value": 2.283,
       "prev_value": 2.192,
-      "change": 0.098,
+      "change": 0.091,
       "signal": "⚪",
       "source": "BEA via FRED",
-      "updated_at": "2026-11-25T22:05:10.405361Z"
+      "updated_at": "2026-12-23T19:25:34.270839Z"
     },
     {
       "id": "RSXFS",
@@ -143,13 +143,13 @@
       "category": "growth",
       "unit": "% YoY",
       "frequency": "monthly",
-      "latest_date": "2026-10-01",
-      "latest_value": 12.77,
-      "prev_value": 10.147,
-      "change": 2.623,
+      "latest_date": "2026-11-01",
+      "latest_value": 5.014,
+      "prev_value": 12.577,
+      "change": -7.563,
       "signal": "⚪",
       "source": "Census via FRED",
-      "updated_at": "2026-12-03T15:44:05.604285Z"
+      "updated_at": "2026-12-23T19:25:37.214784Z"
     },
     {
       "id": "PAYEMS",
@@ -263,13 +263,13 @@
       "category": "sentiment",
       "unit": "Index",
       "frequency": "daily",
-      "latest_date": "2026-12-21",
-      "latest_value": 17.0,
-      "prev_value": 17.39,
-      "change": -0.39,
+      "latest_date": "2026-12-22",
+      "latest_value": 17.35,
+      "prev_value": 17.0,
+      "change": 0.35,
       "signal": "⚪",
       "source": "CBOE via FRED",
-      "updated_at": "2026-12-22T19:46:41.783311Z"
+      "updated_at": "2026-12-23T19:25:44.314510Z"
     },
     {
       "id": "NFCI",
@@ -278,13 +278,13 @@
       "category": "sentiment",
       "unit": "Index",
       "frequency": "weekly",
-      "latest_date": "2026-12-11",
-      "latest_value": -0.433,
-      "prev_value": -0.429,
-      "change": -0.004,
+      "latest_date": "2026-12-18",
+      "latest_value": -0.438,
+      "prev_value": -0.433,
+      "change": -0.005,
       "signal": "⚪",
       "source": "Chicago Fed via FRED",
-      "updated_at": "2026-12-16T21:28:21.136100Z"
+      "updated_at": "2026-12-23T19:25:45.522622Z"
     },
     {
       "id": "STLFSI4",
@@ -293,13 +293,13 @@
       "category": "sentiment",
       "unit": "Index",
       "frequency": "weekly",
-      "latest_date": "2026-12-11",
-      "latest_value": -0.2243,
-      "prev_value": -0.4515,
-      "change": 0.227,
+      "latest_date": "2026-12-18",
+      "latest_value": -0.2358,
+      "prev_value": -0.2243,
+      "change": -0.012,
       "signal": "⚪",
       "source": "St. Louis Fed via FRED",
-      "updated_at": "2026-12-16T21:28:22.169371Z"
+      "updated_at": "2026-12-23T19:25:46.522917Z"
     },
     {
       "id": "BAMLC0A0CM",
@@ -308,13 +308,13 @@
       "category": "credit",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-21",
-      "latest_value": 0.96,
-      "prev_value": 0.97,
-      "change": -0.01,
+      "latest_date": "2026-12-22",
+      "latest_value": 0.97,
+      "prev_value": 0.96,
+      "change": 0.01,
       "signal": "⚪",
       "source": "ICE via FRED",
-      "updated_at": "2026-12-22T19:46:44.364250Z"
+      "updated_at": "2026-12-23T19:25:47.391009Z"
     },
     {
       "id": "FEDFUNDS",
@@ -443,13 +443,13 @@
       "category": "credit",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-21",
-      "latest_value": 3.57,
-      "prev_value": 3.65,
-      "change": -0.08,
+      "latest_date": "2026-12-22",
+      "latest_value": 3.58,
+      "prev_value": 3.57,
+      "change": 0.01,
       "signal": "⚪",
       "source": "ICE via FRED",
-      "updated_at": "2026-12-22T19:46:52.741592Z"
+      "updated_at": "2026-12-23T19:25:56.458593Z"
     },
     {
       "id": "HOUST",
@@ -473,13 +473,13 @@
       "category": "housing",
       "unit": "K",
       "frequency": "monthly",
-      "latest_date": "2026-10-01",
-      "latest_value": 701.0,
-      "prev_value": 614.0,
-      "change": 87.0,
+      "latest_date": "2026-11-01",
+      "latest_value": 562.0,
+      "prev_value": 632.0,
+      "change": -70.0,
       "signal": "⚪",
       "source": "Census via FRED",
-      "updated_at": "2026-11-25T22:05:34.269536Z"
+      "updated_at": "2026-12-23T19:25:58.324823Z"
     },
     {
       "id": "EXHOSLUSM495S",
