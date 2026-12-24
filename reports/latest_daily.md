@@ -11,7 +11,7 @@
 | ⚪ **10Y Treasury** | 5.02 % | 10年期公債殖利率 |
 | ⚪ **30Y Treasury** | 5.41 % | 30年期公債殖利率 |
 | 🟡 **10Y−2Y Spread** | 0.17 % | 殖利率曲線利差（負值=倒掛） |
-| ⚪ **HY Spread** | 3.58 % | 高收益債信用利差 |
+| ⚪ **HY Spread** | 3.55 % | 高收益債信用利差 |
 
 ## 📈 最近公布指標
 
@@ -43,8 +43,8 @@
 |------|-----------|--------|----------|------|------|
 | ⚪ NFP 非農就業人數 | `PAYEMS` | **-6.00 K MoM** | -150.00 | ▼ | 2026-11-01 |
 | 🟢 失業率 Unemployment Rate | `UNRATE` | **4.00 %** | -0.10 | ▼ | 2026-11-01 |
-| ⚪ Initial Claims 初次申請失業救濟金 | `ICSA` | **181000.00 人** | -14000.00 | ▼ | 2026-12-12 |
-| ⚪ Continuing Claims 續領失業救濟金 | `CCSA` | **1683000.00 人** | +30000.00 | ▲ | 2026-12-05 |
+| ⚪ Initial Claims 初次申請失業救濟金 | `ICSA` | **181000.00 人** | +0.00 | → | 2026-12-19 |
+| ⚪ Continuing Claims 續領失業救濟金 | `CCSA` | **1652000.00 人** | -19000.00 | ▼ | 2026-12-12 |
 | ⚪ Avg Hourly Earnings 平均時薪 | `CES0500000003` | **2.97 % YoY** | -0.20 | ▼ | 2026-11-01 |
 | ⚪ JOLTS 職位空缺數 | `JTSJOL` | **7739.00 K** | +214.00 | ▲ | 2026-10-01 |
 
@@ -54,10 +54,10 @@
 | 指標 | Series ID | 最新值 | 與前期差 | 趨勢 | 日期 |
 |------|-----------|--------|----------|------|------|
 | ⚪ UMich Consumer Sentiment 密大消費者信心 | `UMCSENT` | **51.50 Index** | +3.50 | ▲ | 2026-11-01 |
-| ⚪ VIX 恐慌指數 | `VIXCLS` | **17.35 Index** | +0.35 | ▲ | 2026-12-22 |
+| ⚪ VIX 恐慌指數 | `VIXCLS` | **15.68 Index** | -1.67 | ▼ | 2026-12-23 |
 | ⚪ NFCI 全國金融環境指數 | `NFCI` | **-0.44 Index** | -0.01 | ▼ | 2026-12-18 |
 | ⚪ STLFSI4 聖路易金融壓力指數 | `STLFSI4` | **-0.24 Index** | -0.01 | ▼ | 2026-12-18 |
 
 
 ---
-*自動生成於 2026-12-24 02:52 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
+*自動生成於 2026-12-24 19:04 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
