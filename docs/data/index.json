@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:43:18.857598Z",
+  "generated_at": "2026-12-28T23:09:28.336350Z",
   "indicators": [
     {
       "id": "CPIAUCSL",
@@ -263,13 +263,13 @@
       "category": "sentiment",
       "unit": "Index",
       "frequency": "daily",
-      "latest_date": "2026-12-23",
-      "latest_value": 15.68,
-      "prev_value": 17.35,
-      "change": -1.67,
+      "latest_date": "2026-12-24",
+      "latest_value": 14.82,
+      "prev_value": 15.68,
+      "change": -0.86,
       "signal": "⚪",
       "source": "CBOE via FRED",
-      "updated_at": "2026-12-24T19:04:29.313017Z"
+      "updated_at": "2026-12-28T23:09:13.492959Z"
     },
     {
       "id": "NFCI",
@@ -308,13 +308,13 @@
       "category": "credit",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-23",
+      "latest_date": "2026-12-24",
       "latest_value": 0.96,
-      "prev_value": 0.97,
-      "change": -0.01,
+      "prev_value": 0.96,
+      "change": 0.0,
       "signal": "⚪",
       "source": "ICE via FRED",
-      "updated_at": "2026-12-24T19:04:32.810432Z"
+      "updated_at": "2026-12-28T23:09:16.511686Z"
     },
     {
       "id": "FEDFUNDS",
@@ -338,13 +338,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-22",
+      "latest_date": "2026-12-24",
       "latest_value": 4.85,
       "prev_value": 4.86,
       "change": -0.01,
       "signal": "⚪",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-24T02:52:46.603369Z"
+      "updated_at": "2026-12-28T23:09:18.193612Z"
     },
     {
       "id": "DGS10",
@@ -353,13 +353,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-22",
-      "latest_value": 5.02,
-      "prev_value": 5.02,
-      "change": 0.0,
+      "latest_date": "2026-12-24",
+      "latest_value": 5.04,
+      "prev_value": 5.03,
+      "change": 0.01,
       "signal": "⚪",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-24T02:52:47.493881Z"
+      "updated_at": "2026-12-28T23:09:19.106174Z"
     },
     {
       "id": "DGS30",
@@ -368,13 +368,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-22",
-      "latest_value": 5.41,
-      "prev_value": 5.41,
-      "change": 0.0,
+      "latest_date": "2026-12-24",
+      "latest_value": 5.43,
+      "prev_value": 5.42,
+      "change": 0.01,
       "signal": "⚪",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-24T02:52:48.442162Z"
+      "updated_at": "2026-12-28T23:09:20.614181Z"
     },
     {
       "id": "T10Y2Y",
@@ -383,13 +383,13 @@
       "category": "rates",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-28",
       "latest_value": 0.19,
-      "prev_value": 0.17,
-      "change": 0.02,
+      "prev_value": 0.19,
+      "change": 0.0,
       "signal": "🟡",
       "source": "Federal Reserve via FRED",
-      "updated_at": "2026-12-25T02:43:12.410850Z"
+      "updated_at": "2026-12-28T23:09:21.811620Z"
     },
     {
       "id": "MORTGAGE30US",
@@ -443,13 +443,13 @@
       "category": "credit",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-23",
-      "latest_value": 3.55,
-      "prev_value": 3.58,
-      "change": -0.03,
+      "latest_date": "2026-12-24",
+      "latest_value": 3.53,
+      "prev_value": 3.55,
+      "change": -0.02,
       "signal": "⚪",
       "source": "ICE via FRED",
-      "updated_at": "2026-12-24T19:04:41.569228Z"
+      "updated_at": "2026-12-28T23:09:25.781381Z"
     },
     {
       "id": "HOUST",
