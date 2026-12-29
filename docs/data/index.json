@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:09:28.336350Z",
+  "generated_at": "2026-12-29T20:35:20.964091Z",
   "indicators": [
     {
       "id": "CPIAUCSL",
@@ -263,13 +263,13 @@
       "category": "sentiment",
       "unit": "Index",
       "frequency": "daily",
-      "latest_date": "2026-12-24",
-      "latest_value": 14.82,
-      "prev_value": 15.68,
-      "change": -0.86,
+      "latest_date": "2026-12-28",
+      "latest_value": 15.43,
+      "prev_value": 14.82,
+      "change": 0.61,
       "signal": "⚪",
       "source": "CBOE via FRED",
-      "updated_at": "2026-12-28T23:09:13.492959Z"
+      "updated_at": "2026-12-29T20:35:05.804418Z"
     },
     {
       "id": "NFCI",
@@ -308,13 +308,13 @@
       "category": "credit",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-28",
       "latest_value": 0.96,
       "prev_value": 0.96,
       "change": 0.0,
       "signal": "⚪",
       "source": "ICE via FRED",
-      "updated_at": "2026-12-28T23:09:16.511686Z"
+      "updated_at": "2026-12-29T20:35:08.766461Z"
     },
     {
       "id": "FEDFUNDS",
@@ -443,13 +443,13 @@
       "category": "credit",
       "unit": "%",
       "frequency": "daily",
-      "latest_date": "2026-12-24",
-      "latest_value": 3.53,
-      "prev_value": 3.55,
-      "change": -0.02,
+      "latest_date": "2026-12-28",
+      "latest_value": 3.52,
+      "prev_value": 3.53,
+      "change": -0.01,
       "signal": "⚪",
       "source": "ICE via FRED",
-      "updated_at": "2026-12-28T23:09:25.781381Z"
+      "updated_at": "2026-12-29T20:35:17.769302Z"
     },
     {
       "id": "HOUST",

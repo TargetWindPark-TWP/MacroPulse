@@ -1,9 +1,13 @@
 {
-  "run_at": "2026-12-29T04:21:00.611203Z",
+  "run_at": "2026-12-29T20:35:23.056595Z",
   "mode": "daily,monthly_end",
   "targets": 33,
-  "updated": 0,
-  "updated_ids": [],
+  "updated": 3,
+  "updated_ids": [
+    "VIXCLS",
+    "BAMLC0A0CM",
+    "BAMLH0A0HYM2"
+  ],
   "alerts": 5,
   "errors": 0
 }
