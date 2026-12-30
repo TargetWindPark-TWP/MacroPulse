@@ -8,10 +8,10 @@
 |------|--------|------|
 | ⚪ **Fed Funds Rate** | 3.88 % | 聯邦基金利率 |
 | ⚪ **2Y Treasury** | 4.85 % | 2年期公債殖利率 |
-| ⚪ **10Y Treasury** | 5.04 % | 10年期公債殖利率 |
-| ⚪ **30Y Treasury** | 5.44 % | 30年期公債殖利率 |
-| 🟡 **10Y−2Y Spread** | 0.22 % | 殖利率曲線利差（負值=倒掛） |
-| ⚪ **HY Spread** | 3.52 % | 高收益債信用利差 |
+| ⚪ **10Y Treasury** | 5.07 % | 10年期公債殖利率 |
+| ⚪ **30Y Treasury** | 5.46 % | 30年期公債殖利率 |
+| 🟡 **10Y−2Y Spread** | 0.23 % | 殖利率曲線利差（負值=倒掛） |
+| ⚪ **HY Spread** | 3.51 % | 高收益債信用利差 |
 
 ## 📈 最近公布指標
 
@@ -54,10 +54,10 @@
 | 指標 | Series ID | 最新值 | 與前期差 | 趨勢 | 日期 |
 |------|-----------|--------|----------|------|------|
 | ⚪ UMich Consumer Sentiment 密大消費者信心 | `UMCSENT` | **51.50 Index** | +3.50 | ▲ | 2026-11-01 |
-| ⚪ VIX 恐慌指數 | `VIXCLS` | **15.43 Index** | +0.61 | ▲ | 2026-12-28 |
-| ⚪ NFCI 全國金融環境指數 | `NFCI` | **-0.44 Index** | -0.01 | ▼ | 2026-12-18 |
-| ⚪ STLFSI4 聖路易金融壓力指數 | `STLFSI4` | **-0.24 Index** | -0.01 | ▼ | 2026-12-18 |
+| ⚪ VIX 恐慌指數 | `VIXCLS` | **15.55 Index** | +0.12 | ▲ | 2026-12-29 |
+| ⚪ NFCI 全國金融環境指數 | `NFCI` | **-0.46 Index** | -0.01 | ▼ | 2026-12-25 |
+| ⚪ STLFSI4 聖路易金融壓力指數 | `STLFSI4` | **-0.72 Index** | -0.49 | ▼ | 2026-12-25 |
 
 
 ---
-*自動生成於 2026-12-30 02:55 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
+*自動生成於 2026-12-30 23:05 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
