@@ -1,9 +1,16 @@
 {
-  "run_at": "2026-12-31T02:56:45.335632Z",
+  "run_at": "2026-12-31T20:03:23.640484Z",
   "mode": "daily,monthly_end,weekly",
   "targets": 33,
-  "updated": 0,
-  "updated_ids": [],
+  "updated": 6,
+  "updated_ids": [
+    "ICSA",
+    "CCSA",
+    "VIXCLS",
+    "BAMLC0A0CM",
+    "MORTGAGE30US",
+    "BAMLH0A0HYM2"
+  ],
   "alerts": 5,
   "errors": 0
 }

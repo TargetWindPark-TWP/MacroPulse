@@ -10,10 +10,6 @@
   "source": "DOL via FRED",
   "raw_observations": [
     {
-      "date": "2024-12-28",
-      "value": 212000.0
-    },
-    {
       "date": "2025-01-04",
       "value": 206000.0
     },
@@ -419,20 +415,20 @@
     },
     {
       "date": "2026-12-12",
-      "value": 181000.0
+      "value": 180000.0
     },
     {
       "date": "2026-12-19",
-      "value": 181000.0
+      "value": 182000.0
+    },
+    {
+      "date": "2026-12-26",
+      "value": 188000.0
     }
   ],
-  "latest_raw_date": "2026-12-19",
-  "latest_raw_value": 181000.0,
+  "latest_raw_date": "2026-12-26",
+  "latest_raw_value": 188000.0,
   "yoy_observations": [
-    {
-      "date": "2025-03-22",
-      "value": 5.66
-    },
     {
       "date": "2025-03-29",
       "value": 6.796
@@ -791,20 +787,20 @@
     },
     {
       "date": "2026-12-12",
-      "value": -8.586
+      "value": -9.091
     },
     {
       "date": "2026-12-19",
-      "value": -9.045
+      "value": -8.543
+    },
+    {
+      "date": "2026-12-26",
+      "value": -5.051
     }
   ],
-  "latest_yoy_date": "2026-12-19",
-  "latest_yoy_value": -9.045,
+  "latest_yoy_date": "2026-12-26",
+  "latest_yoy_value": -5.051,
   "mom_observations": [
-    {
-      "date": "2025-01-04",
-      "value": -2.83
-    },
     {
       "date": "2025-01-11",
       "value": 6.311
@@ -1207,20 +1203,20 @@
     },
     {
       "date": "2026-12-12",
-      "value": -7.179
+      "value": -7.692
     },
     {
       "date": "2026-12-19",
-      "value": 0.0
+      "value": 1.111
+    },
+    {
+      "date": "2026-12-26",
+      "value": 3.297
     }
   ],
-  "latest_mom_date": "2026-12-19",
-  "latest_mom_value": 0.0,
+  "latest_mom_date": "2026-12-26",
+  "latest_mom_value": 3.297,
   "observations": [
-    {
-      "date": "2024-12-28",
-      "value": 212000.0
-    },
     {
       "date": "2025-01-04",
       "value": 206000.0
@@ -1627,15 +1623,19 @@
     },
     {
       "date": "2026-12-12",
-      "value": 181000.0
+      "value": 180000.0
     },
     {
       "date": "2026-12-19",
-      "value": 181000.0
+      "value": 182000.0
+    },
+    {
+      "date": "2026-12-26",
+      "value": 188000.0
     }
   ],
-  "latest_date": "2026-12-19",
-  "latest_value": 181000.0,
-  "fetched_at": "2026-12-24T19:04:24.585091Z",
+  "latest_date": "2026-12-26",
+  "latest_value": 188000.0,
+  "fetched_at": "2026-12-31T20:03:02.411993Z",
   "count": 104
 }
