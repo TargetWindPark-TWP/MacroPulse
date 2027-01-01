@@ -1,15 +1,15 @@
 # 📊 MacroPulse 每日總經速報
 
-> **2026-12-31** · 自動生成 · 資料來源：FRED (St. Louis Fed) + CNN Business
+> **2027-01-01** · 自動生成 · 資料來源：FRED (St. Louis Fed) + CNN Business
 
 ## 🏦 今日利率與殖利率
 
 | 指標 | 最新值 | 說明 |
 |------|--------|------|
 | ⚪ **Fed Funds Rate** | 3.88 % | 聯邦基金利率 |
-| ⚪ **2Y Treasury** | 4.85 % | 2年期公債殖利率 |
-| ⚪ **10Y Treasury** | 5.07 % | 10年期公債殖利率 |
-| ⚪ **30Y Treasury** | 5.46 % | 30年期公債殖利率 |
+| ⚪ **2Y Treasury** | 4.83 % | 2年期公債殖利率 |
+| ⚪ **10Y Treasury** | 5.06 % | 10年期公債殖利率 |
+| ⚪ **30Y Treasury** | 5.47 % | 30年期公債殖利率 |
 | 🟡 **10Y−2Y Spread** | 0.23 % | 殖利率曲線利差（負值=倒掛） |
 | ⚪ **HY Spread** | 3.56 % | 高收益債信用利差 |
 
@@ -60,4 +60,4 @@
 
 
 ---
-*自動生成於 2026-12-31 20:03 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
+*自動生成於 2027-01-01 03:02 UTC · [FRED](https://fred.stlouisfed.org) · [CNN Fear & Greed](https://edition.cnn.com/markets/fear-and-greed)*
