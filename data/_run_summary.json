@@ -1,14 +1,9 @@
 {
-  "run_at": "2027-01-01T03:02:57.246824Z",
+  "run_at": "2027-01-01T20:44:23.975816Z",
   "mode": "daily,monthly_early",
   "targets": 33,
-  "updated": 4,
-  "updated_ids": [
-    "DGS2",
-    "DGS10",
-    "DGS30",
-    "T10Y2Y"
-  ],
+  "updated": 0,
+  "updated_ids": [],
   "alerts": 5,
   "errors": 0
 }
